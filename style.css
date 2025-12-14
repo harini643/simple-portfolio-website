@@ -1,0 +1,44 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+}
+
+input{
+    padding: 10px;
+    width: 70%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    padding: 10px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+li{
+    margin: 10px 0;
+    list-style: none;
+}
+
+/* Style for completed tasks */
+.task-text.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.task-item{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 6px 0;
+}
+
+.task-delete{
+    margin-left: auto;
+}
